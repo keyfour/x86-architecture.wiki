@@ -52,9 +52,9 @@ Welcome to the x86-architecture wiki!
 ## Segmented Addressing
 
 There is possible to use *segmented addressing* - a form of addressing where a program may have many
-independent address spaces, called **segments**. For example, a program can keep its code (instructions) and stack
-in separate segments. Code addresses would always refer to the code space, and stack addresses would always
-refer to the stack space.
+independent address spaces, called **segments**. For example, a program can store its instructions and stack
+in separate segments. Code addresses would always refer to the code space with instructions, and stack a
+ddresses would always refer to the stack space.
 
 > Segment-register:Byte-address
 
