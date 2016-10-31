@@ -24,6 +24,8 @@ Welcome to the x86-architecture wiki!
     * [Registers](#registers)
         * [General-purpose registers](#general-purpose-registers)
         * [Segment Registers](#segment-registers)
+    * [Instructions](#instructions)
+        * [General-purpose instructions](#general-purpose-instructions)
 * [Appendix of Tables](#appendix-of-tables)
 * [References](#references)
 
@@ -317,7 +319,9 @@ Bit Offset  |  Value  |  Name                             |  Type     |  Descrip
 1           |  0      |  Reserved                         |           |
 0           |  CF     |  Carry Flag                       |  Status   |  Set if an arithmetic operation generates a carry or a borrow out of the mostsignificant bit of the result; cleared otherwise.This flag indicates an overflow condition forunsigned-integer arithmetic.It is also used in multiple-precision arithmetic.
 
-#Instructions
+## Instructions
+
+### General-purpose instructions
 
 #Appendix of Tables
 
