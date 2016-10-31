@@ -21,11 +21,11 @@ Welcome to the x86-architecture wiki!
         * [Flat memory model](#flat-memory-model)
         * [Segmented memory model](#segmented-memory-model)
         * [Real-address mode memory model](#real-address-mode-memory-model)
-    * [Registers](#registers)
-        * [General-purpose registers](#general-purpose-registers)
-        * [Segment Registers](#segment-registers)
-    * [Instructions](#instructions)
-        * [General-purpose instructions](#general-purpose-instructions)
+* [Registers](#registers)
+    * [General-purpose registers](#general-purpose-registers)
+    * [Segment Registers](#segment-registers)
+* [Instructions](#instructions)
+    * [General-purpose instructions](#general-purpose-instructions)
 * [Appendix of Tables](#appendix-of-tables)
 * [References](#references)
 
@@ -177,9 +177,9 @@ The real-address mode uses a specific implementation of segmented memory in whic
 program and the operating system/executive consists of an array of segments of up to 64 KBytes in size each.
 The maximum size of the linear address space in real-address mode is 2²° bytes.
 
-## Registers
+# Registers
 
-### General-purpose registers
+## General-purpose registers
 
 The 32-bit general-purpose registers EAX, EBX, ECX, EDX, ESI, EDI, EBP, and ESP are provided for holding the
 following items:
@@ -206,7 +206,7 @@ following items:
 |      | DI   | EDI    | Pointer to data (or destination) in the segment pointed to by <br>the ES register; destination pointer for string operations  |
 |      | SP   | ESP    | Stack pointer (in the SS segment)                                                                                             |
 
-### Segment Registers
+## Segment Registers
 
 The segment registers (CS, DS, SS, ES, FS, and GS) hold 16-bit segment selectors. A segment selector is a special
 pointer that identifies a segment in memory. To access a particular segment in memory, the segment selector for
@@ -280,7 +280,7 @@ program, task, or handler currently being executed. All stack operations use the
 segment. Unlike the CS register, the SS register can be loaded explicitly, which permits application programs to set
 up multiple stacks and switch among them.
 
-### EFLAGS Register
+## EFLAGS Register
 
 #### Table 4. EFLAGS registers [ [csv][8] ]
 
@@ -319,9 +319,9 @@ Bit Offset  |  Value  |  Name                             |  Type     |  Descrip
 1           |  0      |  Reserved                         |           |
 0           |  CF     |  Carry Flag                       |  Status   |  Set if an arithmetic operation generates a carry or a borrow out of the mostsignificant bit of the result; cleared otherwise.This flag indicates an overflow condition forunsigned-integer arithmetic.It is also used in multiple-precision arithmetic.
 
-## Instructions
+# Instructions
 
-### General-purpose instructions
+## General-purpose instructions
 
 #Appendix of Tables
 
