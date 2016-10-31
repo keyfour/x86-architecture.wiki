@@ -27,6 +27,7 @@ Welcome to the x86-architecture wiki!
 * [Instructions](#instructions)
     * [General-purpose instructions](#general-purpose-instructions)
         * [Data Transfer Instructions](#data-transfer-instructions)
+        * [Binary Arithmetic Instructions](#binary-arithmetic-instructions)
 * [Appendix of Tables](#appendix-of-tables)
 * [References](#references)
 
@@ -362,6 +363,27 @@ Bit Offset  |  Value  |  Name                             |  Type     |  Descrip
 | CBW/CWDE      | Convert byte to word/Convert word to doubleword in EAX register.                                                                                                |
 | MOVSX         | Move and sign extend
 
+### Binary Arithmetic Instructions
+
+#### Table 6. Binary Arithmetic Instructions [ [csv][10] ]
+
+Instruction  |   Description
+-------------|--------------------------------------
+ADCX         |   Unsigned integer add with carry.
+ADOX         |   Unsigned integer add with overflow.
+ADD          |   Integer add.
+ADC          |   Add with carry.
+SUB          |   Subtract.
+SBB          |   Subtract with borrow.
+IMUL         |   Signed multiply.
+MUL          |   Unsigned multiply.
+IDIV         |   Signed divide.
+DIV          |   Unsigned divide.
+INC          |   Increment.
+DEC          |   Decrement.
+NEG          |   Negate.
+CMP          |   Compare.
+
 #Appendix of Tables
 
 * [Table 1. Bit and Byte Order](#table-1-bit-and-byte-order--csv-)
@@ -369,6 +391,7 @@ Bit Offset  |  Value  |  Name                             |  Type     |  Descrip
 * [Table 3. General-purpose registers](#table-3-general-purpose-registers--csv-)
 * [Table 4. EFLAGS registers](#table-4-eflags-registers--csv-)
 * [Table 5. Data Transfer Instructions](#table-5-data-transfer-instructions--csv-)
+* [Table 6. Binary Arithmetic Instructions](#table-6-binary-arithmetic-instructions--csv-)
 
 #References
 
@@ -384,3 +407,4 @@ Bit Offset  |  Value  |  Name                             |  Type     |  Descrip
 [7]: http://wiki.osdev.org "The OSDev Wiki"
 [8]: tables/eflags_register.csv
 [9]: tables/data_transfer_instructions.csv
+[10]: tables/binary_arithmetic_instructions.csv "Binary Arithmetic Instructions Download"
