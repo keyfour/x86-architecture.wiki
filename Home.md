@@ -26,6 +26,7 @@ Welcome to the x86-architecture wiki!
     * [Segment Registers](#segment-registers)
 * [Instructions](#instructions)
     * [General-purpose instructions](#general-purpose-instructions)
+        * [Data Transfer Instructions](#data-transfer-instructions)
 * [Appendix of Tables](#appendix-of-tables)
 * [References](#references)
 
@@ -323,12 +324,51 @@ Bit Offset  |  Value  |  Name                             |  Type     |  Descrip
 
 ## General-purpose instructions
 
+### Data Transfer Instructions
+
+#### Table 5. Data Transfer Instructions [ [csv][9] ]
+
+| Instruction   | Description                                                                                                                                                     |
+|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| MOV           | Move data between general-purpose registers; move data between memory and generali-purpose, or segment registers; move immediates to general-purpose registers. |
+| CMOVE/CMOVZ   | Conditional move if equal/Conditional move if zero.                                                                                                             |
+| CMOVNE/CMOVNZ | Conditional move if not equal/Conditional move if not zero.                                                                                                     |
+| CMOVA/CMOVNBE | Conditional move if above/Conditional move if not below or equal.                                                                                               |
+| CMOVAE/CMOVNB | Conditional move if above or equal/Conditional move if not below.                                                                                               |
+| CMOVB/CMOVNAE | Conditional move if below/Conditional move if not above or equal.                                                                                               |
+| CMOVBE/CMOVNA | Conditional move if below or equal/Conditional move if not above.                                                                                               |
+| CMOVG/CMOVNLE | Conditional move if greater/Conditional move if not less or equal.                                                                                              |
+| CMOVGE/CMOVNL | Conditional move if greater or equal/Conditional move if not less.                                                                                              |
+| CMOVL/CMOVNGE | Conditional move if less/Conditional move if not greater or equal.                                                                                              |
+| CMOVLE/CMOVNG | Conditional move if less or equal/Conditional move if not greater.                                                                                              |
+| CMOVC         | Conditional move if carry.                                                                                                                                      |
+| CMOVNC        | Conditional move if not carry.                                                                                                                                  |
+| CMOVO         | Conditional move if overflow.                                                                                                                                   |
+| CMOVNO        | Conditional move if not overflow.                                                                                                                               |
+| CMOVS         | Conditional move if sign (negative).                                                                                                                            |
+| CMOVNS        | Conditional move if not sign (non-negative).                                                                                                                    |
+| CMOVP/CMOVPE  | Conditional move if parity/Conditional move if parity even.                                                                                                     |
+| CMOVNP/CMOVPO | Conditional move if not parity/Conditional move if parity odd.                                                                                                  |
+| XCHG          | Exchange.                                                                                                                                                       |
+| BSWAP         | Byte swap.                                                                                                                                                      |
+| XADD          | Exchange and add.                                                                                                                                               |
+| CMPXCHG       | Compare and exchange.                                                                                                                                           |
+| CMPXCHG8B     | Compare and exchange 8 bytes.                                                                                                                                   |
+| PUSH          | Push onto stack.                                                                                                                                                |
+| POP           | Pop off of stack.                                                                                                                                               |
+| PUSHA/PUSHAD  | Push general-purpose registers onto stack.                                                                                                                      |
+| POPA/POPAD    | Pop general-purpose registers from stack.                                                                                                                       |
+| CWD/CDQ       | Convert word to doubleword/Convert doubleword to quadword.                                                                                                      |
+| CBW/CWDE      | Convert byte to word/Convert word to doubleword in EAX register.                                                                                                |
+| MOVSX         | Move and sign extend
+
 #Appendix of Tables
 
 * [Table 1. Bit and Byte Order](#table-1-bit-and-byte-order--csv-)
 * [Table 2. General-purpose registers](#table-2-general-purpose-registers--csv-)
 * [Table 3. General-purpose registers](#table-3-general-purpose-registers--csv-)
 * [Table 4. EFLAGS registers](#table-4-eflags-registers--csv-)
+* [Table 5. Data Transfer Instructions](#table-5-data-transfer-instructions--csv-)
 
 #References
 
@@ -343,4 +383,4 @@ Bit Offset  |  Value  |  Name                             |  Type     |  Descrip
 [6]: tables/gen_purp_registers_part_2.csv "General-purpose registers"
 [7]: http://wiki.osdev.org "The OSDev Wiki"
 [8]: tables/eflags_register.csv
-
+[9]: tables/data_transfer_instructions.csv
