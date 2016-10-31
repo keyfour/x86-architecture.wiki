@@ -301,3 +301,4 @@ up multiple stacks and switch among them.
 [4]: http://www.codeproject.com/Articles/45788/The-Real-Protected-Long-mode-assembly-tutorial-for "The Real, Protected, Long mode assembly tutorial for PCs"
 [5]: tables/gen_purp_registers_part_1.csv "General-purpose registers"
 [6]: tables/gen_purp_registers_part_2.csv "General-purpose registers"
+[7]: http://wiki.osdev.org "The OSDev Wiki"
