@@ -1,0 +1,15 @@
+Instruction, Description
+ADCX, Unsigned integer add with carry.
+ADOX, Unsigned integer add with overflow.
+ADD, Integer add.
+ADC, Add with carry.
+SUB, Subtract.
+SBB, Subtract with borrow.
+IMUL, Signed multiply.
+MUL, Unsigned multiply.
+IDIV, Signed divide.
+DIV, Unsigned divide.
+INC, Increment.
+DEC, Decrement.
+NEG, Negate.
+CMP, Compare.
