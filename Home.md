@@ -26,7 +26,7 @@ Welcome to the x86-architecture wiki!
         * [Segment Registers](#segment-registers)
 * [Appendix of Tables](#appendix-of-tables)
 * [References](#references)
-                                                               
+
 #Basic Architecture
 
 ## Bit and Byte Order
@@ -280,15 +280,51 @@ up multiple stacks and switch among them.
 
 ### EFLAGS Register
 
+#### Table 4. EFLAGS registers [ [csv][8] ]
 
+Bit Offset  |  Value  |  Name                             |  Type     |  Description
+------------|---------|-----------------------------------|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+31          |  0      |  Reserved                         |           |
+30          |  0      |  Reserved                         |           |
+29          |  0      |  Reserved                         |           |
+28          |  0      |  Reserved                         |           |
+27          |  0      |  Reserved                         |           |
+26          |  0      |  Reserved                         |           |
+25          |  0      |  Reserved                         |           |
+24          |  0      |  Reserved                         |           |
+23          |  0      |  Reserved                         |           |
+22          |  0      |  Reserved                         |           |
+21          |  ID     |  ID Flag                          |  System   |  The ability of a program to set or clear this flag indicates support for the CPUID instruction.
+20          |  VIP    |  Virtual Interrupt Pending        |  System   |  Set to indicate that an interrupt is pending; clear when no interrupt is pending.
+19          |  VIF    |  Virtual Interrupt Flag           |  System   |  Virtual image of the IF flag. Used in conjunction with the VIP flag.
+18          |  AC     |  Aligment Control/Access Control  |  System   |  If the AM bit is set in the CR0 register, alignment checking of user-mode data accesses is enabled if and only if this flag is 1.
+17          |  VM     |  Virtual-8086 Mode                |  System   |  Set to enable virtual-8086 mode; clear to return to protected mode without virtual-8086 mode semantics.
+16          |  RF     |  Resume Flag                      |  System   |  Controls the processor’s response to debug exceptions.
+15          |  0      |  Reserved                         |           |
+14          |  NT     |  Nested Task                      |  System   |  Controls the chaining of interrupted and called tasks. Set when the current task is linked to the previously executed task; cleared when the current task is not linked to another task.
+13          |  IOPL   |  I/O Privilege Level              |  System   |  Indicates the I/O privilege level of the currently running program or task. The current privilege level (CPL) of the currently running program or task must be less than or equal to the I/O privilege level to access the I/O address space. The POPF and IRET instructions can modify this field only when operating at a CPL of 0.
+12          |         |                                   |           |
+11          |  OF     |  Overflow Flag                    |  Status   |  Set if the integer result is too large a positive number or too small a negative number (excluding the sign-bit) to fit in the destination operand; cleared otherwise. This flag indicates an overflow condition for signed-integer (two’s complement) arithmetic.
+10          |  DF     |  Direction Flag                   |  Control  |  Setting the DF flag causes the string instructions to auto-decrement (to process strings from high addresses to low addresses). Clearing the DF flag causes the string instructions to auto-increment (process strings from low addresses to high addresses).
+9           |  IF     |  Interrupt Enable Flag            |  System   |  Controls the response of the processor to maskable interrupt requests. Set to respond to maskable interrupts; cleared to inhibit maskable interrupts.
+8           |  TF     |  Trap Flag                        |  System   |  Set to enable single-step mode for debugging; clear to disable single-step mode.
+7           |  SF     |  Sign Flag                        |  Status   |  Set equal to the most-significant bit of the result, which is the sign bit of a signed integer. (0 indicates a positive value and 1 indicates a negative value.)
+6           |  ZF     |  Zero Flag                        |  Status   |  Set if the result is zero; cleared otherwise.
+5           |  0      |  Reserved                         |           |
+4           |  AF     |  Auxiliary Carry Flag             |  Status   |  Set if an arithmetic operation generates a carry or a borrow out of bit 3 of the result; cleared otherwise. This flag is used in binary-coded decimal (BCD) arithmetic.
+3           |  0      |  Reserved                         |           |
+2           |  PF     |  Parity Flag                      |  Status   |  Set if the least-significant byte of the result contains an even number of 1 bits;cleared otherwise.
+1           |  0      |  Reserved                         |           |
+0           |  CF     |  Carry Flag                       |  Status   |  Set if an arithmetic operation generates a carry or a borrow out of the mostsignificant bit of the result; cleared otherwise.This flag indicates an overflow condition forunsigned-integer arithmetic.It is also used in multiple-precision arithmetic.
 
 #Instructions
 
 #Appendix of Tables
 
-* [Table 1. Bit and Byte Order](#table-1-bit-and-byte-order--csv-) 
+* [Table 1. Bit and Byte Order](#table-1-bit-and-byte-order--csv-)
 * [Table 2. General-purpose registers](#table-2-general-purpose-registers--csv-)
 * [Table 3. General-purpose registers](#table-3-general-purpose-registers--csv-)
+* [Table 4. EFLAGS registers](#table-4-eflags-registers--csv-)
 
 #References
 
@@ -302,3 +338,5 @@ up multiple stacks and switch among them.
 [5]: tables/gen_purp_registers_part_1.csv "General-purpose registers"
 [6]: tables/gen_purp_registers_part_2.csv "General-purpose registers"
 [7]: http://wiki.osdev.org "The OSDev Wiki"
+[8]: tables/eflags_register.csv
+
