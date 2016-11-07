@@ -397,6 +397,7 @@ CMP          |   Compare.
 
 1. [Intel® 64 and IA-32 Architectures Software Developer’s Manual][1] (PDF)
 2. [The Real, Protected, Long mode assembly tutorial for PCs][4]
+3. [x86 Instruction Set Reference][11]
 
 [1]: http://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-manual-325462.pdf "Intel® 64 and IA-32 Architectures Software Developer’s Manual"
 [2]: http://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-optimization-manual.pdf "Intel® 64 and IA-32 Architectures Optimization Reference Manual"
@@ -408,3 +409,4 @@ CMP          |   Compare.
 [8]: tables/eflags_register.csv
 [9]: tables/data_transfer_instructions.csv
 [10]: tables/binary_arithmetic_instructions.csv "Binary Arithmetic Instructions Download"
+[11]: http://x86.renejeschke.de/ "x86 Instruction Set Reference"
